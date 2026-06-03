@@ -1,0 +1,29 @@
+{
+  "name": "rft_exactrack",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "ENV=qa playwright test",
+    "test:headed": "ENV=qa playwright test --headed",
+    "test:ui": "ENV=qa playwright test --ui",
+    "test:debug": "ENV=qa playwright test --debug",
+    "test:smoke": "ENV=qa playwright test --grep @smoke --project=chromium",
+    "test:staging": "ENV=staging playwright test",
+    "test:prod": "ENV=prod playwright test",
+    "report": "playwright show-report",
+    "allure:generate": "allure generate allure-results --clean -o allure-report",
+    "allure:open": "allure open allure-report",
+    "allure:report": "npm run allure:generate && npm run allure:open"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "allure-commandline": "^2.42.0",
+    "allure-playwright": "^3.9.0",
+    "docx": "^9.7.1"
+  }
+}
